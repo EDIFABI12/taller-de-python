@@ -4,7 +4,7 @@ productos = [
         "precio": 5000,
         "cantidad": 2 },
     {
-        "nombre": "Lápiz",
+        "nombre": "Lápiz", 
         "precio": 2000,
         "cantidad": 3
     }
